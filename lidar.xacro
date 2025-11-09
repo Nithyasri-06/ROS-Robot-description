@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<robot name="lidar" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <xacro:include filename="$(find lidar_description)/urdf/materials.xacro" />
+  <xacro:include filename="$(find lidar_description)/urdf/lidar.trans" />
+  <xacro:include filename="$(find lidar_description)/urdf/lidar.gazebo" />
+
+  <link name="base_link">
+    <inertial>
+      <origin xyz="..." />
+      ...
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="package://lidar_description/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="silver"/>
+    </visual>
+    <collision>...</collision>
+  </link>
+
+  <!-- Additional links: right_wheel_1, left_wheel_1, lidar_1 -->
+  <!-- Joints: Revolute 1, Revolute 2, Rigid 3 -->
+
+</robot>
